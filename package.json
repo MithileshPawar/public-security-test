@@ -10,7 +10,7 @@
   "dependencies": {
     "lodash": "4.17.20",
     "express": "4.17.1",
-    "axios": "0.21.1",
+    "axios": "0.33.0",
     "minimist": "1.2.5",
     "json5": "2.2.1",
     "yaml": "2.1.1",
